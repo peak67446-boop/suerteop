@@ -15,8 +15,9 @@ jobs:
       - uses: gradle/gradle-build-action@v2
         with:
           gradle-version: 7.3.3
+          build-root-directory: suerteop/suerteop
           arguments: build
       - uses: actions/upload-artifact@v4
         with:
           name: suerteop-jar
-          path: build/libs/*.jar
+          path: suerteop/suerteop/build/libs/*.jar
