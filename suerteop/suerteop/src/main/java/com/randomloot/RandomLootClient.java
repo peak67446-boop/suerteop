@@ -16,7 +16,7 @@ public class RandomLootClient implements ClientModInitializer {
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             boolean down = client.player != null
                     && client.currentScreen == null
-                    && InputUtil.isKeyPressed(client.getWindow().getHandle(), GLFW.GLFW_KEY_R);
+                    && InputUtil.isKeyPressed(client.getWindow().getHandle(), GLFW.GLFW_KEY_O);
 
             if (down && !wasDown) {
                 ClientPlayNetworking.send(RandomLoot.ROLL_PACKET, PacketByteBufs.create());
